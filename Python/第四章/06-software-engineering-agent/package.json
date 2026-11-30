@@ -1,0 +1,31 @@
+{
+	"name": "06-software-engineering-agent-python",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"description": "第四章综合实战：能够分析代码、修改文件并验证结果的软件开发 Agent（Python 版）",
+	"scripts": {
+		"dev": "concurrently -k -n server,web -c blue,green \"npm:dev:server\" \"npm:dev:web\"",
+		"dev:server": "uv run python -m app.main",
+		"dev:web": "vite --config web/vite.config.ts",
+		"check": "vue-tsc -p web/tsconfig.json --noEmit",
+		"build": "npm run check && vite build --config web/vite.config.ts",
+		"test": "uv run python -B -m unittest discover -s tests -v",
+		"start": "uv run python -m app.main"
+	},
+	"engines": {
+		"node": ">=20.19.0"
+	},
+	"dependencies": {
+		"@lucide/vue": "^1.27.0",
+		"vue": "^3.5.0"
+	},
+	"devDependencies": {
+		"@types/node": "^22.18.1",
+		"@vitejs/plugin-vue": "^6.0.0",
+		"concurrently": "^9.2.1",
+		"typescript": "^5.9.2",
+		"vite": "^7.1.5",
+		"vue-tsc": "^3.0.0"
+	}
+}

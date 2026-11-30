@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+web-dist/
+workspaces/*
+!workspaces/.gitkeep
+.env
+.DS_Store
+*.log

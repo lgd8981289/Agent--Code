@@ -1,0 +1,13 @@
+[project]
+name = "06-software-engineering-agent-python"
+version = "1.0.0"
+description = "第四章综合实战：能够分析代码、修改文件并验证结果的软件开发 Agent（Python 版）"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.116.0,<1.0.0",
+    "httpx>=0.28.0,<1.0.0",
+    "uvicorn[standard]>=0.35.0,<1.0.0",
+]
+
+[tool.uv]
+package = false
